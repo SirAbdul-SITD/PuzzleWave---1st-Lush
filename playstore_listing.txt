@@ -1,0 +1,110 @@
+# PUZZLEWAVE — GOOGLE PLAY STORE LISTING
+# Bundle ID: com.lushdevs.puzzlewave
+# ═══════════════════════════════════════
+
+APP TITLE (50 chars max)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PuzzleWave: Word Scramble Puzzle Game
+
+SHORT DESCRIPTION (80 chars max)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Surf colorful word puzzles! 3,000+ words, 21 categories, 3 awesome game modes.
+
+LONG DESCRIPTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🌈 PuzzleWave — Ride Every Wave of Words!
+
+Bright, colorful, and bursting with words — PuzzleWave is the word scramble game that makes vocabulary fun for everyone. Tap letters, build words, ride the wave!
+
+🎮 THREE WAVE MODES
+🧩 Classic Wave — 21 categories to explore, 100 freshly shuffled words each session.
+⛓ Chain Wave — Words flow like a wave — last letter connects to the next. Stay in the flow!
+⚡ Blitz Wave — 60 seconds of word surfing. Power-ups, combos, and personal bests.
+
+✅ FEATURES
+• 3,000+ words · 21 categories
+• Vibrant coral & teal color theme
+• Blast tiles for explosive score bonus
+• Streak combos with wave multipliers
+• Hint & Shuffle power-ups
+• 100% offline · No ads · Free forever
+
+📚 21 CATEGORIES
+Animals · Food · Sports · Science · Countries · Nature · Technology · Emotions
+Music · Travel · Movies · Mythology · Space · History · Cooking · Fashion
+Art · Body · Weather · Equipment · Professions
+
+Download PuzzleWave and ride the word wave! 🌈
+
+CATEGORY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Games > Word
+
+CONTENT RATING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Everyone (E) — IARC: 3+ / Everyone
+No violence · No mature content · No in-app purchases
+
+TAGS / KEYWORDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+word game, anagram, word scramble, word puzzle, brain training, vocabulary,
+spelling game, letter puzzle, offline game, free word game, family game,
+word challenge, educational game, crossword, wordle, scrabble alternative
+
+PRICING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Free · No in-app purchases · No ads · No subscriptions
+
+CONTACT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Email:       support@puzzlewave.app
+Website:     https://puzzlewave.app
+Privacy URL: https://puzzlewave.app/privacy
+
+WHAT'S NEW — Version 1.0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎉 Welcome to PuzzleWave v1.0!
+
+• 3 game modes: Classic, Chain & Blitz
+• 3,000+ words across 21 categories
+• Blast tiles, streak combos & coin rewards
+• Hint & Shuffle power-ups
+• Background music & sound effects
+• Fully offline — no internet required
+• Zero ads — 100% free forever
+
+Enjoying the game? Leave a review! ⭐⭐⭐⭐⭐
+
+DATA SAFETY (Google Play)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Data collected:       None
+Data shared:          None
+Data encrypted:       N/A (no data collected)
+User deletion option: N/A (no data collected)
+Families Policy:      YES — safe for all ages
+
+PERMISSIONS DECLARED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERNET — Flutter SDK requirement; not used for data transmission
+VIBRATE  — Haptic feedback on correct/wrong answers
+
+GRAPHIC ASSETS CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ icon.png           — 512×512px (in assets/images/)
+✅ feature_image.png  — 1024×500px (in assets/images/)
+✅ privacy_policy.html — host and paste the URL into Play Console
+☐  Screenshots        — Capture min 2 from your device
+   Suggested screens:
+   1. Home/Menu screen
+   2. Classic gameplay mid-word
+   3. Chain mode with connector visible
+   4. Blitz with timer showing
+   5. Level complete / stars screen
+
+BUNDLE DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Package:    com.puzzlewave.words
+App Name:   PuzzleWave
+Version:    1.0.0 (code 1)
+Min SDK:    21 (Android 5.0 Lollipop)
+Target SDK: 34 (Android 14)
